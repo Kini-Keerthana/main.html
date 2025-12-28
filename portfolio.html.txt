@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+</head>
+
+<body>
+    <h2 align="center"><mark>&#9733;</mark> Kini Keerthana Portfolio <mark>&#9733;</mark> </h2>
+    <hr>
+    <p align="center">Aspriring Engineer | Java & Web Learner</p>
+    <hr>
+    <h2>&#128105;&#8205;&#128187; About Me</h2>
+    <p>Hello! I am learning java programming and web development. I love building simple and practical projects.</p>
+    <hr>
+    <h2>&#128736; SKills</h2>
+    <ul>
+        <li>
+            C programming
+        </li>
+        <li>Java</li>
+        <li>
+            html
+        </li>
+        <li>problem solving</li>
+    </ul>
+    <hr>
+    <h2> &#128193; Projects</h2>
+    <table border="=" 1 ">
+    <tr>
+        <th>Project Name</th>
+        <th>Language</th>
+        <th>Status</th>
+    </tr>
+    <tr>
+        <td>Contact Management System</td>
+    <td>C</td>
+<td>Completed</td></tr>
+<tr>
+    <td>Portfolio Website</td>
+    <td>HTML</td>
+    <td>In Progress</td>
+</tr>
+<tr>
+    <td>Campus Navigator</td>
+    <td>Java</td>
+    <td>Completed</td>
+</tr>
+    </table>
+    <!-- <hr> -->
+    <h2>&#127925; My Favorite</h2>
+    <p>Voice Message</p>
+    <audio controls></audio>
+    <p>Video </p>
+    <video controls width=" 250 "></video>
+    <h3>Contact me </h3>
+    <form action=" action.php "></form>
+    <h4>Contact details </h4>
+    <p>Name :  <input type="text " placeholder=" Enter name "> </p>
+    <!-- <input type="text " placeholder=" Enter name ">  -->
+     <p>Email : <input type="text " placeholder=" Enter email "></p>
+     <!-- <p>Gender </p>
+     <label>
+        <input type="radio ",name="gender " value=" male "> Male
+     </label>
+    <input type="radio ",name="gender " value=" male "> Male
+    <input type="radio " name=" gender " value="female ">Female
+    <input type="radio "> -->
+    <p>Gender:
+    <label>
+        <input type="radio " name="gender " value="Female "> Female
+    </label>
+&nbsp;&nbsp;
+    <label>
+        <input type="radio " name="gender " value="Male "> Male
+    </label>
+
+    <label>
+        <input type="radio " name="gender " value="Other "> Other
+    </label>
+</p>
+<pre>
+<p>Skills Known:<input type=" checkbox "value=" C " >C <input type="ckeckbox " value=" HTML ">Html 
+    <br>
+             <input type="checkbox "value=" Java ">Java <input type="checkbox " value=" Python " >Python
+    </pre>
+</p>
+<p>Country : <select name="Country ">
+    <!-- <option value=" ">Select a Country</option> -->
+<option value="India ">India</option>
+    <option value=" USA ">USA</option>
+    <option value=" UK "> UK</option>
+    <option value=" Italy "> Italy</option>
+
+</select>
+</p>
+<p>Message : <textarea  name="feedback " placeholder=" Please give your feedback "></textarea></p>
+<input type=" submit " value=" SUBMIT ">
+ <h2>&#128205; Location</h2>
+ <hr>
+<p>2025 Kini Keerthana <a href="https://github.com/ ">Github</a> <a href=" https://www.linkedin.com/ ">linkedin</a></p>
+
+</body>
+
+</html>
